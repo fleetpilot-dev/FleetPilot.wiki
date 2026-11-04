@@ -1,0 +1,1 @@
+FleetPilot is [GPL-3.0-or-later](https://github.com/ChristianHandy/FleetPilot/blob/main/LICENSE). Wiki pages summarise the [documentation in the repository](https://github.com/ChristianHandy/FleetPilot/tree/main/docs), which is authoritative. Found something wrong? [Open an issue](https://github.com/ChristianHandy/FleetPilot/issues/new).
