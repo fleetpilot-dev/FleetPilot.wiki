@@ -7,7 +7,7 @@ FleetPilot runs on one machine in your network and reaches your servers over SSH
 In the **Shell** of your Proxmox node:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/ChristianHandy/FleetPilot/main/proxmox/fleetpilot-lxc.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/fleetpilot-dev/FleetPilot/main/proxmox/fleetpilot-lxc.sh)"
 ```
 
 It creates an unprivileged Debian container, installs FleetPilot with HTTPS, and prints the address and the admin password. The password is also saved in `/root/fleetpilot-credentials.txt` inside the container.
@@ -17,7 +17,7 @@ It creates an unprivileged Debian container, installs FleetPilot with HTTPS, and
 As root on the machine:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ChristianHandy/FleetPilot/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/fleetpilot-dev/FleetPilot/main/install.sh | bash
 ```
 
 Then open `https://<server-ip>` and sign in as `admin` with the password the installer shows. **Write it down: it is shown once.**
@@ -36,6 +36,6 @@ Set them in front of the command, for example `FP_NONINTERACTIVE=1 FP_EXTRAS=yes
 | `FP_EXTRAS` | `yes` on a Pi | Fan, IPMI and USB-HID tools |
 | `FP_BRANCH` | `main` | Branch or tag to install, e.g. `v1.8.1` |
 
-Everything else (unattended installs, your own certificate, ports, backups, high-security settings, uninstalling): **[installation guide](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/installation.md)** ([Deutsch](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/de/installation.md), [简体中文](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/zh-CN/installation.md)).
+Everything else (unattended installs, your own certificate, ports, backups, high-security settings, uninstalling): **[installation guide](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/installation.md)** ([Deutsch](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/de/installation.md), [简体中文](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/zh-CN/installation.md)).
 
 Next: **[[First steps]]**

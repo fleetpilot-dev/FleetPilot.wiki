@@ -13,7 +13,7 @@
 - [[Releases]]
 
 **Links**
-- [Live demo](https://christianhandy.github.io/FleetPilot/demo/)
-- [User guide](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/user-guide.md)
-- [Releases](https://github.com/ChristianHandy/FleetPilot/releases)
-- [Discussions](https://github.com/ChristianHandy/FleetPilot/discussions)
+- [Live demo](https://fleetpilot-dev.github.io/FleetPilot/demo/)
+- [User guide](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/user-guide.md)
+- [Releases](https://github.com/fleetpilot-dev/FleetPilot/releases)
+- [Discussions](https://github.com/fleetpilot-dev/FleetPilot/discussions)

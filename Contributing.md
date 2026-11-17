@@ -1,12 +1,12 @@
 # Contributing
 
-FleetPilot needs **testers, translators, reviewers and developers**. No homelab needed: the [live demo](https://christianhandy.github.io/FleetPilot/demo/) and the demo lab emulate the machines.
+FleetPilot needs **testers, translators, reviewers and developers**. No homelab needed: the [live demo](https://fleetpilot-dev.github.io/FleetPilot/demo/) and the demo lab emulate the machines.
 
 ## Ways to help
 
-- **Test it** on your hardware and [report what breaks](https://github.com/ChristianHandy/FleetPilot/issues/new?template=bug_report.yml), or tell us how it went in [Discussions](https://github.com/ChristianHandy/FleetPilot/discussions).
-- **Pick a task:** [good first issues](https://github.com/ChristianHandy/FleetPilot/labels/good%20first%20issue) · [help wanted](https://github.com/ChristianHandy/FleetPilot/labels/help%20wanted) · [translation](https://github.com/ChristianHandy/FleetPilot/labels/translation). Comment "I'd like to work on this" and wait to be assigned; assigned issues without activity for two weeks become free again.
-- **Rewrite AI-written code by hand** ([#201](https://github.com/ChristianHandy/FleetPilot/issues/201)), **review pull requests**, or become a second maintainer ([#230](https://github.com/ChristianHandy/FleetPilot/issues/230)).
+- **Test it** on your hardware and [report what breaks](https://github.com/fleetpilot-dev/FleetPilot/issues/new?template=bug_report.yml), or tell us how it went in [Discussions](https://github.com/fleetpilot-dev/FleetPilot/discussions).
+- **Pick a task:** [good first issues](https://github.com/fleetpilot-dev/FleetPilot/labels/good%20first%20issue) · [help wanted](https://github.com/fleetpilot-dev/FleetPilot/labels/help%20wanted) · [translation](https://github.com/fleetpilot-dev/FleetPilot/labels/translation). Comment "I'd like to work on this" and wait to be assigned; assigned issues without activity for two weeks become free again.
+- **Rewrite AI-written code by hand** ([#201](https://github.com/fleetpilot-dev/FleetPilot/issues/201)), **review pull requests**, or become a second maintainer ([#230](https://github.com/fleetpilot-dev/FleetPilot/issues/230)).
 
 ## Your first pull request
 
@@ -19,7 +19,7 @@ FleetPilot needs **testers, translators, reviewers and developers**. No homelab 
    python -m coverage run -m pytest -q && python -m coverage report && ruff check .
    ```
 3. Add tests (in `tests/`) and a line in `CHANGELOG.md` under *Unreleased* if users notice the change.
-4. Sign off every commit: `git commit -s` ([DCO](https://github.com/ChristianHandy/FleetPilot/blob/main/CONTRIBUTING.md#sign-off-dco)).
+4. Sign off every commit: `git commit -s` ([DCO](https://github.com/fleetpilot-dev/FleetPilot/blob/main/CONTRIBUTING.md#sign-off-dco)).
 5. Open the pull request and fill in the template, including the **AI assistance** section.
 
 ## What checks your pull request
@@ -33,4 +33,4 @@ FleetPilot needs **testers, translators, reviewers and developers**. No homelab 
 
 A **summary comment** on the pull request says what fails and how to fix it. Using AI to learn or to understand the code is fine; the code you submit should be your own. Say honestly in the AI assistance section what you used: a maintainer can allow a pull request after review.
 
-Everything in detail: [CONTRIBUTING.md](https://github.com/ChristianHandy/FleetPilot/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/ChristianHandy/FleetPilot/blob/main/CODE_OF_CONDUCT.md)
+Everything in detail: [CONTRIBUTING.md](https://github.com/fleetpilot-dev/FleetPilot/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/fleetpilot-dev/FleetPilot/blob/main/CODE_OF_CONDUCT.md)

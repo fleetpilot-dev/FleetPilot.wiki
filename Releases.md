@@ -29,4 +29,4 @@ Releases are prepared by a workflow, published by another, and signed with the m
 
 **Hotfix:** the first run creates `release/X.Y` from the newest stable tag and stops. Merge the fix into that branch by pull request, run *hotfix* again, release, then merge `release/X.Y` back into `main`.
 
-The workflow refuses to run when nothing is under *Unreleased* in the changelog. Details: [CONTRIBUTING.md → Releases](https://github.com/ChristianHandy/FleetPilot/blob/main/CONTRIBUTING.md#releases).
+The workflow refuses to run when nothing is under *Unreleased* in the changelog. Details: [CONTRIBUTING.md → Releases](https://github.com/fleetpilot-dev/FleetPilot/blob/main/CONTRIBUTING.md#releases).

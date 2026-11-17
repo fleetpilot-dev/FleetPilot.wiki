@@ -2,7 +2,7 @@
 
 **FleetPilot** is one self-hosted dashboard for your homelab: Linux and Windows updates, vulnerability scans, SMART disk health, Proxmox VMs, TrueNAS and Unraid, backup servers, FRITZ!Box / OpenWrt / OPNsense routers and fans. Agentless over SSH and APIs, with 2FA and an audit trail.
 
-**[▶ Try the live demo](https://christianhandy.github.io/FleetPilot/demo/)** (the real app in your browser, against an emulated homelab) · [Website](https://christianhandy.github.io/FleetPilot/) · [Latest release](https://github.com/ChristianHandy/FleetPilot/releases/latest)
+**[▶ Try the live demo](https://fleetpilot-dev.github.io/FleetPilot/demo/)** (the real app in your browser, against an emulated homelab) · [Website](https://fleetpilot-dev.github.io/FleetPilot/) · [Latest release](https://github.com/fleetpilot-dev/FleetPilot/releases/latest)
 
 ## Start here
 
@@ -26,8 +26,8 @@
 
 The documentation lives in the repository and is the authoritative source; this wiki is the short version with links into it.
 
-- [User guide](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/user-guide.md) · [Benutzerhandbuch](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/de/benutzerhandbuch.md) · [简体中文](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/zh-CN/user-guide.md) · [PDFs and other languages](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/user-guides/README.md)
-- [Installation guide](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/installation.md) · [Security policy](https://github.com/ChristianHandy/FleetPilot/blob/main/SECURITY.md) · [Windows support](https://github.com/ChristianHandy/FleetPilot/blob/main/WINDOWS_SUPPORT.md) · [Routers](https://github.com/ChristianHandy/FleetPilot/blob/main/docs/routers.md) · [Plugins](https://github.com/ChristianHandy/FleetPilot/blob/main/PLUGIN_REPOSITORY.md)
-- [Changelog](https://github.com/ChristianHandy/FleetPilot/blob/main/CHANGELOG.md) · [Roadmap](https://github.com/ChristianHandy/FleetPilot/blob/main/ROADMAP.md) · [Governance](https://github.com/ChristianHandy/FleetPilot/blob/main/GOVERNANCE.md)
+- [User guide](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/user-guide.md) · [Benutzerhandbuch](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/de/benutzerhandbuch.md) · [简体中文](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/zh-CN/user-guide.md) · [PDFs and other languages](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/user-guides/README.md)
+- [Installation guide](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/installation.md) · [Security policy](https://github.com/fleetpilot-dev/FleetPilot/blob/main/SECURITY.md) · [Windows support](https://github.com/fleetpilot-dev/FleetPilot/blob/main/WINDOWS_SUPPORT.md) · [Routers](https://github.com/fleetpilot-dev/FleetPilot/blob/main/docs/routers.md) · [Plugins](https://github.com/fleetpilot-dev/FleetPilot/blob/main/PLUGIN_REPOSITORY.md)
+- [Changelog](https://github.com/fleetpilot-dev/FleetPilot/blob/main/CHANGELOG.md) · [Roadmap](https://github.com/fleetpilot-dev/FleetPilot/blob/main/ROADMAP.md) · [Governance](https://github.com/fleetpilot-dev/FleetPilot/blob/main/GOVERNANCE.md)
 
-Questions: [Discussions](https://github.com/ChristianHandy/FleetPilot/discussions) · Bugs: [Issues](https://github.com/ChristianHandy/FleetPilot/issues/new?template=bug_report.yml) · Security problems: [report privately](https://github.com/ChristianHandy/FleetPilot/security/advisories/new), never in a public issue.
+Questions: [Discussions](https://github.com/fleetpilot-dev/FleetPilot/discussions) · Bugs: [Issues](https://github.com/fleetpilot-dev/FleetPilot/issues/new?template=bug_report.yml) · Security problems: [report privately](https://github.com/fleetpilot-dev/FleetPilot/security/advisories/new), never in a public issue.
